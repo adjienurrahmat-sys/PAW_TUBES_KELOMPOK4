@@ -1,6 +1,7 @@
 <?php
 namespace App\Http\Controllers;
 
+// Fitur Menu (Alya): pencarian, filter ketersediaan, pengurutan, stok & sold out
 use App\Models\Menu;
 use Illuminate\Http\Request;
 
